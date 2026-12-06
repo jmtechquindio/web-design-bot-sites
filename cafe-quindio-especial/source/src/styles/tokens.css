@@ -1,0 +1,26 @@
+:root {
+  --color-primary: #6366F1;
+  --color-secondary: #0B1120;
+  --color-accent: #06B6D4;
+  --color-bg: #0F172A;
+  --color-surface: #1E293B;
+  --color-text: #F8FAFC;
+
+  --font-heading: 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --text-h1: 31px;
+  --text-h2: 25px;
+  --text-h3: 20px;
+  --text-body: 16px;
+  --text-label: 13px;
+  --line-height: 1.55;
+  --letter-spacing: 0.0em;
+
+  --radius: 16px;
+  --button-radius: 12px;
+  --border-card: 1px solid rgba(15, 23, 42, 0.09);
+  --shadow-card: 0 14px 35px -12px rgba(15, 23, 42, 0.14);
+  --card-padding: 28px;
+  --container-max: 1240px;
+  --image-filter: saturate(1.06);
+}

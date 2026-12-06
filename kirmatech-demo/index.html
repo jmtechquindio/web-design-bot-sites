@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KirmaTech Demo — Vista previa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: #F8FAFC;
+      color: #0F172A;
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.6;
+      letter-spacing: 0.0em;
+      overflow-x: hidden;
+    }
+    h1, h2, h3 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 700; margin: 0 0 10px 0; line-height: 1.18; }
+    h1 { font-size: clamp(1.9rem, 3.8vw, 31px); }
+    h2 { font-size: clamp(1.45rem, 2.8vw, 25px); }
+    h3 { font-size: 20px; }
+    .container { width: min(1180px, 100% - 32px); margin: 0 auto; }
+    .header-row, .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .nav-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: inherit; text-decoration: none; font-weight: 500; }
+    .btn-primary {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #1D4ED8; color: #fff; border: none;
+      border-radius: 12px;
+      padding: 11px 20px; font-weight: 600; text-decoration: none; cursor: pointer;
+    }
+    .lead { font-size: 1.08rem; opacity: 0.88; max-width: 64ch; }
+    .split-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; align-items: center; }
+    .card-grid, .bento-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; margin-top: 20px; }
+    @media (min-width: 780px) {
+      .bento-grid > :first-child { grid-column: span 2; }
+    }
+    .card {
+      background: #FFFFFF;
+      color: #0F172A;
+      border: 1px solid rgba(15, 23, 42, 0.09);
+      border-radius: 16px;
+      box-shadow: 0 14px 35px -12px rgba(15, 23, 42, 0.14);
+      padding: 28px;
+      
+    }
+    .hero-visual { min-height: 200px; display: flex; flex-direction: column; justify-content: center; gap: 8px; }
+    .badge {
+      display: inline-block; width: fit-content; padding: 4px 10px;
+      border-radius: 999px; background: #0EA5E9; color: #fff;
+      font-size: 13px; font-weight: 700;
+    }
+    .contact-form { display: grid; gap: 12px; max-width: 520px; margin-top: 18px; }
+    .contact-form label { display: grid; gap: 4px; font-size: 0.92rem; font-weight: 600; }
+    .contact-form input, .contact-form textarea {
+      padding: 9px 11px; border-radius: 6px; border: 1px solid rgba(15,23,42,0.2); font: inherit;
+    }
+    [data-section-id] { cursor: pointer; transition: outline 0.15s ease; }
+    [data-section-id]:hover { outline: 2px solid #0EA5E9; outline-offset: -2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header id="header" data-section-id="8eb9dcf6" data-section-type="header"
+                style="background:#FFFFFF; color:#0F172A; padding:20px 0; margin:0px 0; ">
+                
+            <div class="container header-row">
+              <strong class="brand" style="display:inline-flex;align-items:center;gap:10px;">KirmaTech Demo</strong>
+              <nav aria-label="Navegación principal" class="nav-links">
+                <a href="#servicios">Servicios</a><a href="#beneficios">Beneficios</a><a href="#testimonios">Testimonios</a><a href="#contacto">Contacto</a>
+                <a class="btn-primary" href="#contacto">Solicitar demo</a>
+              </nav>
+            </div>
+            </header><section id="hero" data-section-id="513f072a" data-section-type="hero"
+                style="background:#F8FAFC; color:#0F172A; padding:84px 0; margin:0px 0; ">
+                
+            <div class="container split-grid">
+              <div>
+                <h1>KirmaTech Demo: impulsa tu presencia en Servicios digitales</h1>
+                <p class="lead">Soluciones digitales pensadas para tus clientes</p>
+                <p>Diseñamos experiencias claras para Clientes y empresas interesadas en soluciones modernas con foco en resultados.</p>
+                <a class="btn-primary" href="#contacto">Empezar ahora</a>
+              </div>
+              <div class="card hero-visual">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNjAgMTgwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IklsdXN0cmFjacOzbiBTZXJ2aWNpb3MgZGlnaXRhbGVzIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImhnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFENEVEOCIgc3RvcC1vcGFjaXR5PSIwLjE4Ii8+PHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMEVBNUU5IiBzdG9wLW9wYWNpdHk9IjAuMjIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMzYwIiBoZWlnaHQ9IjE4MCIgcng9IjE0IiBmaWxsPSJ1cmwoI2hnKSIvPjxjaXJjbGUgY3g9IjI5MCIgY3k9IjQ4IiByPSIzNCIgZmlsbD0iIzBFQTVFOSIgZmlsbC1vcGFjaXR5PSIwLjI4Ii8+PHJlY3QgeD0iMjQiIHk9IjI4IiB3aWR0aD0iMTcwIiBoZWlnaHQ9IjE4IiByeD0iNiIgZmlsbD0iIzFENEVEOCIvPjxyZWN0IHg9IjI0IiB5PSI1OCIgd2lkdGg9IjIyMCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiMwRjE3MkEiIGZpbGwtb3BhY2l0eT0iMC40NSIvPjxyZWN0IHg9IjI0IiB5PSI3NiIgd2lkdGg9IjE4MCIgaGVpZ2h0PSIxMCIgcng9IjUiIGZpbGw9IiMwRjE3MkEiIGZpbGwtb3BhY2l0eT0iMC4zIi8+PHJlY3QgeD0iMjQiIHk9IjEwOCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzFENEVEOCIgc3Ryb2tlLW9wYWNpdHk9IjAuMzUiLz48cmVjdCB4PSIxMzIiIHk9IjEwOCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzBFQTVFOSIgc3Ryb2tlLW9wYWNpdHk9IjAuNDUiLz48cmVjdCB4PSIyNDAiIHk9IjEwOCIgd2lkdGg9Ijk2IiBoZWlnaHQ9IjQ0IiByeD0iMTAiIGZpbGw9IiMxRDRFRDgiLz48L3N2Zz4=" alt="Vista visual Servicios digitales" style="width:100%;height:auto;border-radius:8px;filter:saturate(1.06);" />
+                <span class="badge">Moderno · Landing page</span>
+                <h3>KirmaTech Demo</h3>
+                <p style="margin:0">Servicios digitales</p>
+              </div>
+            </div>
+            </section><section id="servicios" data-section-id="d81f59da" data-section-type="servicios"
+                style="background:#FFFFFF; color:#0F172A; padding:64px 0; margin:0px 0; ">
+                
+            <div class="container">
+              <h2>Nuestros servicios</h2>
+              <p class="lead">Capacidades clave adaptadas a Servicios digitales</p>
+              
+              <div class="card-grid"><article class="card">
+                    <h3>Estrategia digital</h3>
+                    <p>Diagnóstico y plan de acción orientado a conversión.</p>
+                </article><article class="card">
+                    <h3>Implementación ágil</h3>
+                    <p>Desarrollo modular, rápido y fácil de mantener.</p>
+                </article><article class="card">
+                    <h3>Soporte continuo</h3>
+                    <p>Acompañamiento técnico, métricas y mejora constante.</p>
+                </article></div>
+              
+              
+            </div>
+            </section><section id="beneficios" data-section-id="783b1eaf" data-section-type="beneficios"
+                style="background:#F8FAFC; color:#0F172A; padding:64px 0; margin:0px 0; ">
+                
+            <div class="container">
+              <h2>¿Por qué elegirnos?</h2>
+              <p class="lead">Ventajas concretas desde el primer día</p>
+              
+              <div class="card-grid"><article class="card">
+                    <h3>Entrega rápida</h3>
+                    <p>Procesos claros sin fricciones innecesarias.</p>
+                </article><article class="card">
+                    <h3>Diseño responsive</h3>
+                    <p>Experiencia consistente en móvil, tablet y escritorio.</p>
+                </article><article class="card">
+                    <h3>Enfoque en conversión</h3>
+                    <p>Cada sección guía al visitante hacia una acción.</p>
+                </article></div>
+              
+              
+            </div>
+            </section><section id="testimonios" data-section-id="32b1b3a9" data-section-type="testimonios"
+                style="background:#FFFFFF; color:#0F172A; padding:64px 0; margin:0px 0; ">
+                
+            <div class="container">
+              <h2>Lo que dicen nuestros clientes</h2>
+              <p class="lead">Experiencias reales trabajando juntos</p>
+              
+              <div class="card-grid"><article class="card">
+                    <h3>Laura Gómez — Directora Comercial</h3>
+                    <p>“Logramos lanzar la nueva web en tiempo récord y duplicar los leads.”</p>
+                </article><article class="card">
+                    <h3>Carlos Méndez — Fundador</h3>
+                    <p>“El diseño transmite exactamente la seriedad y cercanía de nuestra marca.”</p>
+                </article></div>
+              
+              
+            </div>
+            </section><section id="contacto" data-section-id="6f5f4a62" data-section-type="contacto"
+                style="background:#FFFFFF; color:#0F172A; padding:64px 0; margin:0px 0; ">
+                
+            <div class="container">
+              <h2>Contacto</h2>
+              <p class="lead">Estamos disponibles para responder tus consultas</p>
+              <p>Escríbenos a contacto@kirmatechdemo.com o completa el formulario.</p>
+              
+              
+            <form class="card contact-form" onsubmit="event.preventDefault(); this.querySelector('.form-status').textContent='Solicitud enviada en vista previa.';">
+              <label>Nombre <input required type="text" placeholder="Tu nombre" /></label>
+              <label>Correo <input required type="email" placeholder="tu@correo.com" /></label>
+              <label>Mensaje <textarea rows="3" placeholder="Cuéntanos sobre tu proyecto"></textarea></label>
+              <button type="submit" class="btn-primary">Enviar mensaje</button>
+              <p class="form-status" role="status"></p>
+            </form>
+              
+            </div>
+            </section><footer id="footer" data-section-id="c696aecc" data-section-type="footer"
+                style="background:#0F172A; color:#ffffff; padding:36px 0; margin:0px 0; ">
+                
+            <div class="container footer-row">
+              <div><strong>KirmaTech Demo</strong><p>© 2026 KirmaTech Demo. Todos los derechos reservados.</p></div>
+              <p>Inicio · Servicios · Privacidad · Términos</p>
+            </div>
+            </footer>
+  </main>
+  <script>
+    document.querySelectorAll('[data-section-id]').forEach(function(el) {
+      el.addEventListener('click', function(e) {
+        if (e.target.closest('form, input, textarea, button')) return;
+        window.parent.postMessage({
+          type: 'WDB_SELECT_SECTION',
+          sectionId: el.getAttribute('data-section-id'),
+          sectionType: el.getAttribute('data-section-type')
+        }, '*');
+      });
+    });
+  </script>
+</body>
+</html>
